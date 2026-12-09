@@ -32,11 +32,8 @@ Aplicación de análisis y clasificación de ventas con Python y Streamlit. Incl
 
 [Ver demostración](https://tamboia-dwm8mksqdtvwqpcz2y9eaj.streamlit.app/)
 
-### [LUANY – Sistema de inventario](https://github.com/GiaTNH/luany-inventario-ia)
-Sistema web para la gestión de productos, proveedores, ventas y movimientos de inventario. Desarrollado con Java y Spring Boot, con base de datos MySQL y funciones de seguridad para el acceso por roles.
-
-### [AccesoEdu – Plataforma educativa](https://github.com/GiaTNH/AccesoEdu)
-Plataforma educativa desarrollada con React y Supabase. Integra autenticación, almacenamiento de recursos y control de acceso a la información según los roles y las instituciones.
+### [LUANY – Sistema de inventario](https://github.com/kyaram1622/luany-inventario-ia)
+Sistema web para la gestión de productos, proveedores, ventas y movimientos de inventario. Desarrollado con Java y Spring Boot, con base de datos MySQL, control de acceso por roles, verificación adicional de inicio de sesión y un asistente integrado con Google Gemini. Esta publicación mantiene la referencia al proyecto de origen y a las contribuciones de sus colaboradores.
 
 ## En qué estoy trabajando
 
