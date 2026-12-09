@@ -1,67 +1,54 @@
-# ¡Hola! Soy Kyara 👋
+# Hola, soy Kyara 👋
 
-### Desarrolladora de software en formación 💻
+Desarrolladora de software en formación, interesada en **desarrollo web y backend**. Me gusta construir aplicaciones que resuelvan problemas concretos, trabajar con bases de datos y mejorar la calidad del código mediante pruebas y buenas prácticas.
 
-Me interesa el desarrollo de aplicaciones web, la inteligencia artificial y el diseño de soluciones tecnológicas.
+Actualmente estoy enfocada en fortalecer mis habilidades para incorporarme a un equipo de desarrollo mediante prácticas o una primera oportunidad laboral.
 
-Actualmente estoy fortaleciendo mis conocimientos en desarrollo frontend, backend y bases de datos mediante proyectos académicos y personales.
-
----
-
-### 🛠️ Tecnologías y herramientas
+## Tecnologías
 
 **Lenguajes**
-- Java
-- Python
-- JavaScript
-- HTML5
-- CSS3
+- Java · Python · JavaScript · SQL
 
-**Frameworks y tecnologías**
-- Spring Boot
-- React
-- Vite
+**Backend**
+- Spring Boot · FastAPI
+- APIs REST · autenticación y autorización
+- SQLAlchemy · Alembic
+
+**Frontend**
+- React · Vite · Streamlit
+- HTML · CSS
 
 **Bases de datos**
-- MySQL
-- PostgreSQL
+- MySQL · PostgreSQL · SQLite
 
 **Herramientas**
-- Git
-- GitHub
-- Visual Studio Code
-- Postman
+- Git · GitHub · GitHub Actions
+- Postman · Visual Studio Code
 
----
+## Proyectos destacados
 
-### 🚀 Proyectos en los que he trabajado
+### [Tambo+ IA](https://github.com/kyaram1622/tamboia)
+Aplicación de análisis y clasificación de ventas con Python y Streamlit. Incluye modelos de machine learning, segmentación con K-Means y un módulo de retroalimentación. También cuenta con una API REST desarrollada con FastAPI, persistencia de datos, autenticación y migraciones de base de datos.
 
-**LUANY – Sistema de gestión de inventario**
+[Ver demostración](https://tamboia-dwm8mksqdtvwqpcz2y9eaj.streamlit.app/)
 
-Sistema web para administrar productos, proveedores, ventas y movimientos de inventario, con integración de inteligencia artificial.
+### [LUANY – Sistema de inventario](https://github.com/GiaTNH/luany-inventario-ia)
+Sistema web para la gestión de productos, proveedores, ventas y movimientos de inventario. Desarrollado con Java y Spring Boot, con base de datos MySQL y funciones de seguridad para el acceso por roles.
 
-**AccesoEdu – Plataforma educativa**
+### [AccesoEdu – Plataforma educativa](https://github.com/GiaTNH/AccesoEdu)
+Plataforma educativa desarrollada con React y Supabase. Integra autenticación, almacenamiento de recursos y control de acceso a la información según los roles y las instituciones.
 
-Plataforma orientada a la gestión educativa y la accesibilidad, desarrollada con React y Supabase.
+## En qué estoy trabajando
 
----
+- Mejorar el diseño y la construcción de APIs REST.
+- Fortalecer mis conocimientos de Java, Spring Boot y Python.
+- Aplicar pruebas, seguridad y buenas prácticas en proyectos.
+- Construir aplicaciones web completas, desde la interfaz hasta la base de datos.
 
-### 📚 Actualmente aprendiendo
-
-- Desarrollo de aplicaciones web.
-- Arquitectura backend.
-- Inteligencia artificial.
-- Gestión de bases de datos.
-- Buenas prácticas de programación.
-
----
-
-### 📊 Mi actividad en GitHub
-
-Siempre buscando aprender, practicar y mejorar mis habilidades mediante nuevos proyectos.
-
----
-
-### 📫 Encuéntrame
+## Contacto
 
 - GitHub: [@kyaram1622](https://github.com/kyaram1622)
+
+---
+
+*Este perfil reúne proyectos académicos y personales en los que he aplicado y sigo fortaleciendo mis conocimientos de desarrollo de software.*
